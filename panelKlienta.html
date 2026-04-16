@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Klienta</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    <style>
+        html { scroll-behavior: smooth; }
+        .text-gradient { background: linear-gradient(90deg,#facc15,#f59e0b); -webkit-background-clip: text; color: transparent; }
+        .card-hover:hover { transform: scale(1.05); transition: transform 0.3s; }
+    </style>
+</head>
+<body class="bg-[#0b0c0e] text-white font-sans overflow-x-hidden">
+
+<nav class="fixed w-full z-50 flex justify-between items-center px-8 py-4 bg-[#0b0c0e]/95 backdrop-blur-lg border-b border-white/10">
+    <a href="index.html" class="flex items-center gap-2 text-xl font-bold text-yellow-400 hover:opacity-80 transition">
+        <i class="fas fa-arrow-left"></i> Wróć na stronę główną
+    </a>
+    <a href="logout.html" class="flex items-center gap-2 text-xl font-bold text-red-500 hover:opacity-80 transition">
+        Wyloguj <i class="fas fa-arrow-right"></i>
+    </a>
+</nav>
+
+<main class="pt-28 px-8 space-y-16">
+
+    <section class="text-center">
+        <h1 class="text-5xl font-extrabold text-gradient mb-4">Witaj, </h1>
+        <p class="text-gray-400 text-lg">Miło Cię widzieć w panelu klienta.</p>
+    </section>
+
+    <section class="grid md:grid-cols-3 gap-8">
+
+        <div class="bg-[#121217] rounded-3xl p-6 shadow-lg card-hover">
+            <h2 class="text-2xl font-bold text-yellow-400 mb-4">Ostatnie logowania</h2>
+            <ul class="text-gray-300 space-y-2">
+            </ul>
+        </div>
+
+        <div class="bg-[#121217] rounded-3xl p-6 shadow-lg card-hover">
+            <h2 class="text-2xl font-bold text-yellow-400 mb-4">Śledź zamówienie</h2>
+            <form class="flex flex-col gap-4">
+                <input type="text" placeholder="Numer zamówienia" class="p-3 rounded-xl bg-[#0b0c0e] border border-white/10 text-white focus:outline-none">
+                <button type="submit" class="px-6 py-3 bg-yellow-500 text-black font-bold rounded-2xl hover:bg-yellow-600 transition">Sprawdź</button>
+            </form>
+        </div>
+
+
+        <div class="bg-[#121217] rounded-3xl p-6 shadow-lg card-hover">
+            <h2 class="text-2xl font-bold text-yellow-400 mb-4">Twoje dane</h2>
+            <div class="space-y-2">
+                <p class="text-gray-300"><span class="font-semibold">Imię:</span> </p>
+                <p class="text-gray-300"><span class="font-semibold">Email:</span> </p>
+                <p class="text-gray-300"><span class="font-semibold">Numer telefonu:</span> </p>
+                <p class="text-gray-300"><span class="font-semibold">Adres:</span> </p>
+            </div>
+            <button class="mt-4 px-6 py-3 bg-yellow-500 text-black font-bold rounded-2xl hover:bg-yellow-600 transition">Edytuj dane</button>
+        </div>
+    </section>
+
+</main>
+
+
+<footer class="bg-[#121217] border-t border-white/10 py-8 mt-12 text-center text-gray-400">
+    &copy;2026 Mateusz Staszek
+</footer>
+
+</body>
+</html>
